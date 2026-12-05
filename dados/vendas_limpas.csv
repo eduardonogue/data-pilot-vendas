@@ -1,0 +1,19 @@
+pedido;data;cliente;categoria;cidade;quantidade;preco_unitario;status;receita
+P01;2025-01-05;C01;Livros;Recife;2;35,0;concluído;70,0
+P02;2025-01-12;C02;Papelaria;Curitiba;3;12,5;concluído;37,5
+P03;2025-01-21;C03;Eletrônicos;Belém;1;180,0;cancelado;180,0
+P04;2025-02-02;C01;Eletrônicos;Recife;1;240,0;concluído;240,0
+P05;2025-02-09;C04;Livros;Salvador;1;52,9;concluído;52,9
+P06;2025-02-19;C05;Papelaria;Curitiba;4;8,25;concluído;33,0
+P07;2025-03-03;C06;Eletrônicos;Fortaleza;2;95,0;concluído;190,0
+P08;2025-03-10;C03;Livros;Belém;1;49,0;cancelado;49,0
+P09;2025-03-27;C02;Papelaria;Curitiba;2;17,0;concluído;34,0
+P10;2025-04-04;C07;Livros;São Paulo;2;42,0;concluído;84,0
+P11;2025-04-12;C01;Papelaria;Recife;1;29,9;concluído;29,9
+P12;2025-04-29;C08;Eletrônicos;Manaus;1;319,9;concluído;319,9
+P13;2025-05-07;C04;Livros;Salvador;3;28,0;concluído;84,0
+P14;2025-05-14;C09;Papelaria;Fortaleza;2;22,5;cancelado;45,0
+P15;2025-05-22;C06;Eletrônicos;Fortaleza;1;120,0;concluído;120,0
+P16;2025-06-06;C10;Livros;São Paulo;1;68,0;concluído;68,0
+P17;2025-06-16;C02;Papelaria;Curitiba;5;9,0;concluído;45,0
+P18;2025-06-25;C08;Eletrônicos;Manaus;2;79,9;concluído;159,8
