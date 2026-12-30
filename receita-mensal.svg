@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Receita mensal dos pedidos concluídos de janeiro a junho de 2025">
+<rect width="960" height="300" rx="16" fill="#0e2034"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f1f7fa">
+<text x="34" y="42" font-size="23" font-weight="bold">Receita mensal</text><text x="34" y="68" font-size="15" fill="#b5cad9">Pedidos concluídos · amostra fictícia de 2025</text>
+<text x="925" y="42" text-anchor="end" font-size="23" fill="#67e8cb" font-weight="bold">R$ 1568,00</text><text x="925" y="68" text-anchor="end" font-size="15" fill="#b5cad9">Total do semestre</text>
+<path d="M34 246H926" stroke="#5d7588"/>
+<g transform="translate(105,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-32.57575757575758" width="88" height="32.57575757575758" rx="4" fill="#629bd4"/><text y="-43.57575757575758">107,50</text><text y="30" fill="#b5cad9">Jan</text></g>
+<g transform="translate(255,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-98.75757575757575" width="88" height="98.75757575757575" rx="4" fill="#629bd4"/><text y="-109.75757575757575">325,90</text><text y="30" fill="#b5cad9">Fev</text></g>
+<g transform="translate(405,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-67.87878787878788" width="88" height="67.87878787878788" rx="4" fill="#629bd4"/><text y="-78.87878787878788">224,00</text><text y="30" fill="#b5cad9">Mar</text></g>
+<g transform="translate(555,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-131.45454545454547" width="88" height="131.45454545454547" rx="4" fill="#67e8cb"/><text y="-142.45454545454547">433,80</text><text y="30" fill="#b5cad9">Abr</text></g>
+<g transform="translate(705,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-61.81818181818182" width="88" height="61.81818181818182" rx="4" fill="#629bd4"/><text y="-72.81818181818181">204,00</text><text y="30" fill="#b5cad9">Mai</text></g>
+<g transform="translate(855,246)" text-anchor="middle" font-size="17"><rect x="-44" y="-82.66666666666667" width="88" height="82.66666666666667" rx="4" fill="#629bd4"/><text y="-93.66666666666667">272,80</text><text y="30" fill="#b5cad9">Jun</text></g></g></svg>
