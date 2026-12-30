@@ -2,6 +2,12 @@
 
 Painel de vendas e chat em português sobre o mesmo recorte de dados. O painel apresenta receita mensal e seis indicadores. No chat, o modelo do OpenRouter escolhe uma função e a aplicação executa o cálculo em Python. O valor exibido ao lado do nome da ferramenta vem diretamente dessa função.
 
+![Receita mensal de pedidos concluídos, de janeiro a junho de 2025. Abril teve o maior valor, R$ 433,80.](receita-mensal.svg)
+
+**Experimente sem chave de API.** Abra o painel, escolha **Livros** e confira a receita por cliente na consulta demonstrativa. O resultado esperado é **R$ 89,73**. Para testar outras perguntas, configure o chat conforme as instruções abaixo.
+
+[Interface](app.py) · [Cálculos](metricas.py) · [Agente](agente.py) · [Dados de exemplo](dados/vendas_limpas.csv)
+
 ## Executar
 
 Use Python 3.12. Na pasta do projeto, execute:
